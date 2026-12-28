@@ -1,0 +1,11 @@
+---
+.title = "Coucou !",
+.date = .date("2027-01-01T00:00:00"),
+.layout = "index.shtml",
+---
+
+Pour découvrir nos dernières péripéties, c'est [par ici](/blog/) !
+
+Pour en savoir plus sur cette idée de voyage, c'est [par là](/about).
+
+:)

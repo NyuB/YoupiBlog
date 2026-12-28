@@ -1,0 +1,9 @@
+---
+.title = "A propos",
+.date = .date("2027-01-01T00:00:00"),
+.layout = "index.shtml",
+---
+
+# France-Afrique à vélo
+
+Sur un malentendu ça peut passer.

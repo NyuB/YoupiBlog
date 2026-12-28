@@ -1,0 +1,11 @@
+---
+.title = "Youpi",
+.date = .date("2026-12-28"),
+.layout = "post.shtml",
+---
+
+# Going on an adventure !
+
+Look at this:
+
+![Trop meugnon non ?](koko.jpg "An image of a koala")
